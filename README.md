@@ -9,13 +9,11 @@
 </p>
 
 ## Execução em Hardware(FPGA) vs Simulação
-
-
-## Arquitetura em Pipeline do Systolic Core
 <p align="center">
 <img title="Custo Amortizadoda Multiplicação de Matrizes overhead fixo diluido pelo lote @300MHz Systolic - 16x16-8 Bits" alt="Alt text" src="images/CustoAmortizadodaMultiplicacaodeMatrizes_ overheadfixodiluidopelolote@300MHzSystolic-16x16.png" width="100%" height="100%">
 </p>
 
+## Arquitetura em Pipeline do Systolic Core
 <p align="center">
 <img title="Arquitetura Systolic Core" alt="Alt text" src="images/DataFlowArchitecturePipelineforGEMM.png" width="100%" height="100%">
 </p>
